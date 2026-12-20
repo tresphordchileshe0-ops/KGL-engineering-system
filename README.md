@@ -4,7 +4,7 @@ A web-based engineering project management interface designed to support project
 
 ## 🚀 Live Demo
 
-**[View the Live Application in the descritpion]**
+**[View the Live Application here [https://admin-workspace-5hh.pages.dev/]]**
 
 Explore the application directly in your browser.
 
